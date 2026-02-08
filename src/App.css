@@ -1,0 +1,193 @@
+:root {
+  --primary: #6366f1;
+  --secondary: #a855f7;
+  --bg-dark: #0f172a;
+  --glass: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  color: white;
+}
+
+.app-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.nav-btn {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-btn.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.4);
+}
+
+/* Glass Card */
+.glass-card {
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+/* Input Styles */
+.task-input-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.task-input-form input {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--glass-border);
+  padding: 12px 15px;
+  border-radius: 12px;
+  color: white;
+  outline: none;
+}
+
+.btn-add {
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  border: none;
+  color: white;
+  padding: 0 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Task Item */
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.task-text { transition: 0.3s; }
+.completed-text {
+  text-decoration: line-through;
+  opacity: 0.5;
+  color: #94a3b8;
+}
+
+.action-btns button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  margin-left: 10px;
+}
+
+/* Progress Bar */
+.progress-bg {
+  background: #334155;
+  height: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 15px;
+}
+.progress-fill {
+  background: linear-gradient(to right, #10b981, #34d399);
+  height: 100%;
+  transition: width 0.5s ease;
+}
+.app {
+  max-width: 500px;
+  margin: auto;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem;
+  margin: 0.4rem 0;
+  border-radius: 6px;
+  background: #f4f4f4;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.task-item:hover {
+  background: #eaeaea;
+}
+
+.task-item.done span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: crimson;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+  margin-top: 1rem;
+}
+
+
+/* Dark Mode */
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem;
+  margin: 0.4rem 0;
+  background: #f4f4f4;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.task-item.done .task-text {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex: 1;
+}
+
+.task-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.edit-input {
+  padding: 0.2rem 0.4rem;
+}
